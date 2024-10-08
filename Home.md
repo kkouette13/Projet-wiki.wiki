@@ -6,11 +6,11 @@
 
 ### _[Définition des anneaux olympiques:](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/General/FR-Olympic-Charter.pdf#page=22)_
 
-> "Le symbole olympique se compose de cinq anneaux entrelacés de dimensions égales (les anneaux olympique), employées seuls, en une ou cinq couleurs. Lorsque la version en cinq couleurs est utilisée, les couleurs sont, de gauche à droite, le bleu, le jaune, le noir, le vert et le rouge. Les anneaux sont entrelacés de gauche à droite; l'anneaux bleu, le noir et le rouge se trouvent en haut, le jaune et le vert en bas, conformément à la reproduction graphique ci-après."
+  * > "Le symbole olympique se compose de cinq anneaux entrelacés de dimensions égales (les anneaux olympique), employées seuls, en une ou cinq couleurs. Lorsque la version en cinq couleurs est utilisée, les couleurs sont, de gauche à droite, le bleu, le jaune, le noir, le vert et le rouge. Les anneaux sont entrelacés de gauche à droite; l'anneaux bleu, le noir et le rouge se trouvent en haut, le jaune et le vert en bas, conformément à la reproduction graphique ci-après."
 
 ### _[Sigification des anneaux olympiques:](https://stillmed.olympics.com/media/Document%20Library/OlympicOrg/General/FR-Olympic-Charter.pdf#page=22)_
 
-> "Le symbole olympique exprime l'activité du mouvement olympique et représente l'union des cinq continents et la rencontre des athlète du monde entier aux Jeux Olympiques
+  * > "Le symbole olympique exprime l'activité du mouvement olympique et représente l'union des cinq continents et la rencontre des athlète du monde entier aux Jeux Olympiques
 
 
 ### >L'HISTOIRE DES ANNEAUX OLYMPIQUES
@@ -27,7 +27,7 @@
 ###### Vous retrouverez [ici](https://youtu.be/jKkFwwI84YQ) ce que représente les anneaux olympiques pour les athlètes 
 
 ### _Au top du podium?_
-Pour toute question sur le nombre de médaille que détiennent chaque pays renseignez vous grace au [classement](https://www.lequipe.fr/jeux-olympiques-ete/page-tableau-des-medailles/par-pays) des pays sur la chaine léquipe.
+Pour toute question sur le nombre de médaille que détiennent chaque pays renseignez vous grace au [_classement_](https://www.lequipe.fr/jeux-olympiques-ete/page-tableau-des-medailles/par-pays) des pays sur la chaine léquipe.
 
 #### _To fast:_
 
